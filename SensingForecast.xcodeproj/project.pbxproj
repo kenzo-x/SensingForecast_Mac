@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A40396072F3C50180002B3D7 /* CoreXLSX in Frameworks */ = {isa = PBXBuildFile; productRef = A40396062F3C50180002B3D7 /* CoreXLSX */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A403958E2F3ABF540002B3D7 /* SensingForecast.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SensingForecast.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A40396072F3C50180002B3D7 /* CoreXLSX in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = SensingForecast;
 			packageProductDependencies = (
+				A40396062F3C50180002B3D7 /* CoreXLSX */,
 			);
 			productName = SensingForecast;
 			productReference = A403958E2F3ABF540002B3D7 /* SensingForecast.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = A40395852F3ABF540002B3D7;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A40396052F3C50180002B3D7 /* XCLocalSwiftPackageReference "External/CoreXLSXPackage" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A403958F2F3ABF540002B3D7 /* Products */;
 			projectDirPath = "";
@@ -325,6 +334,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A40396052F3C50180002B3D7 /* XCLocalSwiftPackageReference "External/CoreXLSXPackage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = External/CoreXLSXPackage;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A40396062F3C50180002B3D7 /* CoreXLSX */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreXLSX;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A40395862F3ABF540002B3D7 /* Project object */;
 }
